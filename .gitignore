@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+medical_venv/
+.env
+
+# Data — too large for GitHub
+data/
+
+# Model checkpoints — too large for GitHub
+checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Results — optional, can commit if you want
+# results/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
